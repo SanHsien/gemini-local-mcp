@@ -12,12 +12,6 @@
       "reviewed": "2026-12-31",
       "revisit": "2027-01-31",
       "reason": "Upstream-owned devDependency (^5.8.3); major bump to 7.x is breaking and deferred until upstream migrates."
-    },
-    "zod": {
-      "deferredLatest": "4.6.7",
-      "reviewed": "2026-12-31",
-      "revisit": "2027-01-31",
-      "reason": "Upstream-owned runtime dependency (^3.24.2); major bump to zod v4 is breaking and deferred until upstream migrates."
     }
   }
 }

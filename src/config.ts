@@ -47,7 +47,7 @@ export const SettingsSchema = z.object({
         .max(1024 * 1024)
         .default(131_072),
     })
-    .default({}),
+    .prefault({}),
   limits: z
     .object({
       maxBodyBytes: z
@@ -72,7 +72,7 @@ export const SettingsSchema = z.object({
       maxListEntries: z.number().int().min(1).max(2000).default(300),
       requestTimeoutMs: z.number().int().min(1000).max(300_000).default(30_000),
     })
-    .default({}),
+    .prefault({}),
   oauth: z
     .object({
       accessTokenTtlSec: z
@@ -116,7 +116,7 @@ export const SettingsSchema = z.object({
       dcrWindowSec: z.number().int().min(60).max(86400).default(3600),
       dcrMaxPerWindow: z.number().int().min(1).max(100).default(5),
     })
-    .default({}),
+    .prefault({}),
   permissions: z
     .object({
       allow: z
@@ -145,7 +145,7 @@ export const SettingsSchema = z.object({
           "Shell(iwr *|*iex*)",
         ]),
     })
-    .default({}),
+    .prefault({}),
   tasks: z
     .record(z.string().regex(/^[a-zA-Z0-9_-]{1,64}$/), TaskDefinitionSchema)
     .default({

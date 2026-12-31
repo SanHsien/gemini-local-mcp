@@ -9,3 +9,7 @@ store.json
 secrets.json
 settings.local.json
 .gemini-local-mcp/
+__pycache__/
+*.py[cod]
+upstream-review-report.md
+dependency-freshness-report.md
