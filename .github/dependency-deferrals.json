@@ -1,0 +1,23 @@
+{
+  "$comment": "每月依賴檢查用：已審視但暫不升級的上游 package.json 宣告；npm 超過 deferredLatest 即恢復提醒。",
+  "deferrals": {
+    "@types/node": {
+      "deferredLatest": "26.6.12",
+      "reviewed": "2026-12-31",
+      "revisit": "2027-01-31",
+      "reason": "Upstream-owned devDependency (^24.19.2); major bump to 26.x not yet tested against upstream baseline."
+    },
+    "typescript": {
+      "deferredLatest": "7.1.2",
+      "reviewed": "2026-12-31",
+      "revisit": "2027-01-31",
+      "reason": "Upstream-owned devDependency (^5.8.3); major bump to 7.x is breaking and deferred until upstream migrates."
+    },
+    "zod": {
+      "deferredLatest": "4.6.7",
+      "reviewed": "2026-12-31",
+      "revisit": "2027-01-31",
+      "reason": "Upstream-owned runtime dependency (^3.24.2); major bump to zod v4 is breaking and deferred until upstream migrates."
+    }
+  }
+}

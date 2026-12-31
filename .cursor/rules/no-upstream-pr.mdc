@@ -1,0 +1,11 @@
+---
+description: Guardrail preventing accidental upstream PRs or pushes
+alwaysApply: true
+---
+
+# Repository Push / PR Boundary
+
+- Target repository ONLY: `SanHsien/gemini-local-mcp`
+- Never open PRs against upstream repositories or push to `upstream`.
+- Always confirm `git remote get-url origin` points to `SanHsien/gemini-local-mcp` before pushing.
+- Always pass explicit `--repo SanHsien/gemini-local-mcp` when creating PRs via `gh`.

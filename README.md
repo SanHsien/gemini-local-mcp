@@ -1,3 +1,7 @@
+<!-- sanhsien-fork-notice -->
+> **Fork 說明**：本倉庫 fork 自 [`shino369/gemini-local-mcp`](https://github.com/shino369/gemini-local-mcp)（MIT），基準 `13062cd`。
+> 僅作獨立 fork 與離線審查維護；**未安裝**至全域環境，亦未開啟常駐 Tailscale Funnel。細節見 [FORK.md](FORK.md)、[docs/DIVERGENCE.md](docs/DIVERGENCE.md) 與 [REVIEW.md](REVIEW.md)。
+
 # gemini-local-mcp
 
 **中文 | [English](README.en.md)**

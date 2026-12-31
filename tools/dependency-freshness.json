@@ -1,0 +1,6 @@
+{
+  "npm": [
+    "package.json"
+  ],
+  "github_actions": true
+}
